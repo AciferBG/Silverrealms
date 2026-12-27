@@ -2,6 +2,10 @@
 
 COPY ~silverrealms/cre/copy~         ~override~
 
+COPY ~%MOD_FOLDER%/cre/AC#ILPPW.cre~ ~override~  // Purpurwurm, animation by incrementis
+  SAY NAME1 @9081 SAY NAME2 @9081
+  WRITE_LONG 0x28 (IDS_OF_SYMBOL (~animate~ ~PURPLE_WORM_INCREMENTIS~))
+
 COPY ~silverrealms/cre/AC#ILLPE.cre~ ~override~ // lightning paraelemental
   SAY NAME1 @9079 SAY NAME2 @9079
 
@@ -3411,4 +3415,4 @@ COPY ~silverrealms/cre/AC#HAMG1.cre~ ~override~ // hammer golem (TSR monstrous c
      
     COPY_EXISTING ~AC#HAMG1.cre~ ~override~
     WRITE_LONG 0x28 (IDS_OF_SYMBOL (~animate~ ~AC#GOLEM_HAMMER~))
-    
+

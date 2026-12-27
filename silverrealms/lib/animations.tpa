@@ -32,6 +32,17 @@
   ACTION_BASH_FOR ~%MOD_FOLDER%/animations/White_dragon_small~ ~^.+\.bam$~ BEGIN
     COPY ~%BASH_FOR_FILESPEC%~ ~override~
   END
+  
+// Purple Worm - animation by Incrementis
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0x3001 slotMax = 0x3fff RET slot END
+ACTION_IF (slot <= 0) BEGIN FAIL ~No free creature animation slot found.~ END
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% PURPLE_WORM_INCREMENTIS~ UNLESS ~PURPLE_WORM_INCREMENTIS~
+CLEAR_IDS_MAP
+COPY ~%MOD_FOLDER%/animations/PurpleWorm/3xxx.ini~ ~override/%hexNumber%.ini~
+ACTION_BASH_FOR ~%MOD_FOLDER%/animations/PurpleWorm~ ~^AC#PW.+\.bam$~ BEGIN
+  COPY ~%BASH_FOR_FILESPEC%~ ~override~
+END
 
 //_____________________________________________________________________________________________________
 // Doomspawn animation

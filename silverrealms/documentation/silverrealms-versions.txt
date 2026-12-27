@@ -1,0 +1,9 @@
+Silverrealms
+Version history
+
+V Open Beta v0.911
+- added purple worm Animation by incrementis
+- removed Tiglath subplot components
+- added BGHall EAX audio support
+- created a new readme
+- updated credits

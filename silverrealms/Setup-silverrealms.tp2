@@ -3,7 +3,8 @@
  *************************************************************************/
 BACKUP ~silverrealms/backup~
 AUTHOR "Acifer"
-VERSION ~Open Beta v0.910~
+README ~silverrealms/documentation/silverrealms-readme.html~
+VERSION ~Open Beta v0.911~
 
 AUTO_TRA ~silverrealms\language\%LANGUAGE%\%s~
 
@@ -931,9 +932,4 @@ INCLUDE ~silverrealms/lib/ToB_ambients.tpa~
 OUTER_SET include_saves = 0
 
 INCLUDE ~silverrealms/lib/silverrealms-worldmap.tpa~
-///////////////////////////////////////////////////////////////////////
-// Story-Elements
-// silverrealms/story
-///////////////////////////////////////////////////////////////////////
-// Tiglath Subplot
-INCLUDE ~silverrealms/story/TIGLATH/tiglath.tpa~
+

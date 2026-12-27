@@ -15,6 +15,14 @@ BUT_ONLY
 APPEND itemexcl.2da ~AC#PLAT8 1~
 BUT_ONLY
 
+// Raum:                       ENV VOL  DECAY DAMP LEVEL
+APPEND ~SNDENVRN.2DA~ ~AC#CAVXL  8  1.0  6.0  0.3  0.8~ UNLESS ~^AC#CAVXL~    // sehr große Höhle, dunkel, langer Nachklang
+
+// Area
+APPEND ~SNDRESRF.2DA~ ~ACIL44  AC#CAVXL~ UNLESS ~^ACIL44~
+APPEND ~SNDRESRF.2DA~ ~ACIL62   BHDRAGN~ UNLESS ~^ACIL62~    // Regency Council
+APPEND ~SNDRESRF.2DA~ ~ACIL63   BHDRAGN~ UNLESS ~^ACIL63~    // Regency Council destroyed
+APPEND ~SNDRESRF.2DA~ ~ACIL64   BHTEMPL~ UNLESS ~^ACIL64~    // Throne hall
 
 
 // Adding Spawn groups to spawngrp.2da

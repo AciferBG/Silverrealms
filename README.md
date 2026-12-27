@@ -90,18 +90,18 @@ If you encounter issues or have suggestions, please report them in the official 
 ## Credits  
 
 **Acifer** – Writing, artwork, game design, programming and music   
-**Weigo** – Worldmap programming 
-**Roberciiik** – Worldmap help for BP-BGT  
-**Taimon** – Coding help, Alpha testing  
-**Argent** – Coding & WeiDU help   
-**The Artisan** – Intellect devourer animation
-**Incrementis** – Purple worm animation  
-**Morywen** – Alpha testing 
-**Jastey** – Alpha testing 
-**Avalon** – Beta testing
-**Lumorus** – Beta testing
-**Infinity Animations Mod** - multiple animations
-**Abaroth** - Iltkazar Floor texture in front of the Regency council, used by permission
+**Weigo** – Worldmap programming   
+**Roberciiik** – Worldmap help for BP-BGT    
+**Taimon** – Coding help, Alpha testing    
+**Argent** – Coding & WeiDU help     
+**The Artisan** – Intellect devourer animation  
+**Incrementis** – Purple worm animation    
+**Morywen** – Alpha testing   
+**Jastey** – Alpha testing   
+**Avalon** – Beta testing  
+**Lumorus** – Beta testing  
+**Infinity Animations Mod** - multiple animations  
+**Abaroth** - Iltkazar Floor texture in front of the Regency council, used by permission  
 
 *Special thanks to everyone who provided feedback and suggestions throughout the development of Silverrealms!*
 

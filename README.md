@@ -1,5 +1,7 @@
 # Silverrealms
 
+**This mod is only available in German!**
+
 ![Silverrealms Logo](https://github.com/AciferBG/Silverrealms/blob/main/pics/silverrealms_icon_01.png)
 
 **Silverrealms** is a quest mod for *Baldur’s Gate II: Enhanced Edition (BG2EE)* and *Enhanced Edition Trilogy (EET)*.  
@@ -75,7 +77,7 @@ After downloading, extract the archive into your game's installation folder and 
 ---
 
 ## Language Support
-This mod is available in **English** and **German**.  
+This mod is **only available in German**  
 The appropriate language version will be selected automatically based on your game installation.
 
 ---

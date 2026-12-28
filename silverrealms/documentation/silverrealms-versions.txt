@@ -1,6 +1,12 @@
 Silverrealms
 Version history
 
+V Open Beta v0.912
+- added wallgroups in most areas
+- repainted lightmaps
+- moved backup to weidu_external
+- added required BG2EE 2.0 or higher check before installation
+
 V Open Beta v0.911
 - added purple worm Animation by incrementis
 - removed Tiglath subplot components

@@ -1,10 +1,10 @@
 /*************************************************************************
  * Silverrealms 
  *************************************************************************/
-BACKUP ~silverrealms/backup~
+BACKUP ~weidu_external/backup/silverrealms~
 AUTHOR "Acifer"
 README ~silverrealms/documentation/silverrealms-readme.html~
-VERSION ~Open Beta v0.911~
+VERSION ~Open Beta v0.912~
 
 AUTO_TRA ~silverrealms\language\%LANGUAGE%\%s~
 
@@ -41,23 +41,6 @@ END
 
 
 ALWAYS
-/*
-  DEFINE_ACTION_FUNCTION autotra_workaround BEGIN
-    COPY ~silverrealms/tra/%LANGUAGE%~  ~silverrealms/language/%LANGUAGE%~
-  END
-
-  LAF autotra_workaround END
-
-  LAF HANDLE_CHARSETS
-    INT_VAR
-      infer_charsets = 1
-    STR_VAR
-      tra_path = EVAL ~silverrealms\language~
-      noconvert_array = fl#noconvert
-      reload_array = fl#reload
-  END
- */
-
 
     //TRAs declared in LANGUAGE must be reloaded
   LOAD_TRA ~silverrealms/language/%LANGUAGE%/setup-silverrealms.tra~
@@ -75,6 +58,7 @@ LANGUAGE ~Deutsch~
 
 
 BEGIN ~Silverrealms - deutsche Open Beta~
+REQUIRE_PREDICATE (GAME_IS ~bg2ee eet~ && FILE_EXISTS ~engine.lua~) @1  // Requires BG2:EE or EET patched to 2.0 or higher.
 
 INCLUDE ~silverrealms/lib/extra_regexp_vars.tph~
 INCLUDE ~silverrealms/lib/functions.tph~

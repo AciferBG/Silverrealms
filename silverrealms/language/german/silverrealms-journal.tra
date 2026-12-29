@@ -7,9 +7,6 @@
 
 Auf meinem Weg durch die Straßen Athkatlas ist mir ein Bote begegnet, der mir eine Nachricht überbracht hat. Sie stammt wohl von einer Gruppe Zwerge, die mich in der Taverne "Zum Tanzenden Riesen" in Zweiwasser, einem kleinen Nest entlang der Eshpurtastraße, treffen möchte.~
 
-@20008   = ~Ein Weg ins Unterreich
-
-Es gibt eine Brücke östlich von Athkatla, die von Zwergen erbaut worden ist. Sie wird "Axtbrücke" genannt. Dort sollte ich nach Hinweisen suchen, um einen Weg ins Unterreich zu finden.~
 @20009   = ~Ein Weg ins Unterreich
 
 In einer Höhle an der Axtbrücke habe ich eine Runentafel gefunden, die vielleicht einen Weg in das Unterreich benennt. Ich sollte sie zu Beldas Diamantklinge bringen.~
@@ -24,56 +21,7 @@ Die Zwerge haben ihre Türen mit einem Schutzmechanismus gesichert. Um den Karte
 @20019   = ~Ein Weg ins Unterreich
 
 Es gibt eine vergessene Höhle in den Kuldingipfeln in Tethyr, die man "Ravimors Höhle" nennt. Dort soll sich ein Zugang ins Unterreich und damit nach Iltkazar befinden.~
-// von hier...___________________________________________________________________________
-@20020   = ~Der Rabe an der Axtbrücke
 
-Ich bin in einer Höhle an der Axtbrücke einem Raben begegnet, der für seinen Meister, einen Magier, ein Zwergenzepter suchen soll. Ich habe mich bereiterklärt, in einer kleineren Höhle danach zu suchen. Sobald ich das Zepter habe, soll ich es dem Raben zurückbringen, damit er es seinem Meister überreichen kann.~
-@20021   = ~Der Rabe an der Axtbrücke
-
-Ich habe das Zepter gefunden - zumindest einen Teil davon. Ich sollte es dem Raben überbringen.~
-@20022   = ~Der Rabe an der Axtbrücke
-
-Ich habe den Teil des Zepters an den Raben übergeben. Sehr glücklich sah er nicht aus, nur mit diesem einen Teil zu seinem Meister zurückkehren zu müssen.~
-@20023   = ~Der Rabe an der Axtbrücke
-
-Der Rabe gab sich mit dem unteren Teil des Zepters nicht zufrieden. Ich soll weiter an der Brücke nach dem Zepterkopf suchen. Dann finde ich hoffentlich eine Möglichkeit, die Brücke wieder zu verlassen, ohne dabei nass zu werden.~
-@20024   = ~Der Rabe an der Axtbrücke
-
-Ich habe die beiden Teile des Zepters an den Raben übergeben. Sehr glücklich sah er nicht aus, nicht mit dem vollständigen Zepter zu seinem Meister zurückkehren zu müssen.~
-@20025   = ~Der Rabe an der Axtbrücke
-
-Ich habe in einer verfallenen Zwergenkammer den Zepterkopf gefunden. Nun muss ich beide Teile dem Raben übergeben, der in der oberen kleinen Höhle neben der Brücke darauf wartet.~
-@20030   = ~Der Rabe an der Axtbrücke
-
-Der Rabe ist mir erneut begegnet. Wenn ich ihm das Zepter aus der Höhle der Axtbrücke besorge, nennt mir sein Meister einen Zugang ins Unterreich.~
-@20031   = ~Der Rabe an der Axtbrücke
-
-Der Rabe ist mir erneut begegnet. Ich soll seinen Meister in einem Turm nördlich von Athkatla aufsuchen. Es scheint so, dass der Magier einen Weg ins Unterreich kennt.~
-@20032   = ~Der Zepterkopf für den Magier
-
-Der Rabe hat mich wieder aufgesucht. Offensichtlich ist ihm jetzt bekannt, wo sich der fehlende Teil des Zepters befindet. Ich soll ein altes Schiffswrack südlich von Athkatla aufsuchen. Sobald der Zepterkopf in meinem Besitz ist, muss ich ihn zum Turm des Magiers bringen.~
-@20033   = ~Der Zepterkopf für den Magier
-
-Der von dem Magier benötigte Zepterkopf befindet sich an Bord eines alten Schiffswracks südlich von Athkatla. Ich soll ihn dort bergen und dem Magier Aldym überbringen.~
-@20034   = ~Der Zepterkopf für den Magier
-
-Ich habe den Kopf des Zepters aus dem Schiffswrack geborgen. Nun muss ich diesen zum Turm des Magiers zurückbringen.~
-@20035   = ~Der Zepterkopf für den Magier
-
-Nun habe ich beide Teile des Zepters abgeliefert. Allerdings findet der Magier Aldym derzeit noch keine Möglichkeit, das Zepter wieder zu vereinigen. Er sendet wieder seinen Vertrauten aus, wenn sich ihm neue Erkenntnisse gezeigt haben.~
-@20036   = ~Das Zepter
-
-Der Meister des Raben möchte, dass ich ihn in seinem Turm nördlich von Athkatla aufsuche. Er scheint eine Möglichkeit gefunden zu haben, die beiden Zepterteile wieder zu vereinigen. Im Austausch dafür möchte er mir eine Möglichkeit nennen, wie ich ins Unterreich gelange. Damit könnte ich meinen Weg nach Iltkazar fortsetzen.~
-@20040   = ~Der Rabe und der Magier
-
-Der Rabe ist mir erneut begegnet. Ich soll seinen Meister in einem Turm nördlich von Athkatla aufsuchen.~
-@20041   = ~Der Rabe und der Magier
-
-Leider ist die Geschichte mit dem Raben nicht gut für seinen "Meister" ausgegangen. Der Turm des Magiers hat sich förmlich in Luft aufgelöst, als ein rabengesichtiges Scheusal erschien, die beiden Zepter entwendete und mitsamt dem Raben wohin auch immer wieder verschwunden ist.~
-@20044   = ~Die Zwergenschmiede
-
-In dem Wolkengipfel-Gebirge gibt es eine alte Zwergenschmiede, in deren Innerem ich versuchen soll, die beiden Zepterteile wieder zu vereinigen.~
-// bis hierhin________________________________________________________________
 @20050	= ~Ein Weg ins Unterreich
 
 Mein erster Auftrag für die Zwerge aus Iltkazar lautet, an einer alten Zwergenbrücke, die passenderweise Axtbrücke genannt wird, nach Hinweisen zu suchen, wo es hier in der Nähe einen Weg zurück ins Unterreich Richtung Iltkazar geben könnte. Ich finde die Brücke, indem ich der Straße gen Osten Richtung Eshpurta folge.~
@@ -158,15 +106,6 @@ Ich habe den Drow-Anführer der Vhaeraun-Anhänger in dem alten Lolth-Tempel get
 @23005   = ~Die Halle des Blutmondes
 
 Ich habe eine kleine Nebenkammer in der Halle des Blutmondes betreten. Irgendwo hier sollte sich ein Hinweis auf König Mith Barak finden lassen.~
-@23010   = ~Ellhimars Tagebuch
-
-In der Halle des Blutmondes habe ich das Tagebuch des Magiers Ellhimar gefunden. Er hatte über Mith Barak einiges herausgefunden. Vielleicht sollte ich das Tagebuch einmal zu Vronia bringen, damit sie es sic ansehen kann.~
-@23011   = ~Ellhimars Tagebuch
-
-Vronia bat mich, an dem Ort von Ellhimars verschwinden nach Hinweisen zu suchen, die ihr helfen könnten, seinen Wahnsinn zu kurieren.~
-@23012   = ~Ellhimars Tagebuch
-
-Vronia hat Ellhimars Tagebuch an sich genommen, um mit Hilfe der Niederschriften Ellhimars geistigen Zustand zu verbessern.~
 
 
 //___________________________Die Reise nach Barakuir
@@ -241,12 +180,6 @@ Vronia Eisenbieger hat mich wieder um Hilfe gebeten. Der Hirnlappen des Älteste
 
 Ich habe die Erinnerungen aus dem Hirnlappen des Ältestenhirnes aktivieren können. Ob mir das gut bekommen ist, wird sich zeigen.~
 //___________________________Drachenangriff
-@51000   = ~Ein Drachenangriff?
-
-Ich bin auf der Axtbrücke unfreiwillig Zeuge der Zerstörungswut eines feuerspeienden Drachen geworden. Er hatte es wohl auf jemanden abgesehen, hat dabei jedoch einen umherziehenden unschuldigen Kaufmann und seine Familie ausgelöscht. Auch wenn es kein Zeichen dafür gibt, dass der Drache zurückkehren könnte, sollte ich dennoch den Himmel über mir im Auge behalten.~
-@51001 = ~Ein Drachenangriff?
-
-Die Elfen, denen der Angriff des Drachen gegolten hat, haben sich in eine nahegelegene Höhle geflüchtet. Sie haben behauptet, den Reiter des Drachen aus dem Sattel geschossen zu haben. Wenn ich Glück habe, finde ich irgendwo draußen an der Brücke seine zertrümmerten Überreste. Irgendetwas sagt mir, dass die Elfen mir noch nützlich sein könnten.~
 //___________________________Charvekannathor, der rote Drache
 @51100   = ~Charvekannathor, der rote Drache
 
@@ -565,15 +498,6 @@ Der Vhaeraun-Priester Daevion'lyr ist tot und ich habe sein heiliges Symbol an m
 Ich habe der Lolth-Priesterin das heilige Symbol Vhaerauns übergeben.~
 
 //___________________________Barakuir
-@62031  = ~Barakuir
-
-Es scheint wohl Aufzeichnungen zu geben, wo dieses Barakuir liegen könnte. Ich soll den Aufseher namens Jorboud Hornfinger am zentralen Schacht der Bibliothek um Hilfe bitten.~
-@62032  = ~Barakuir
-
-Jorboud hat mir prompt die Steintafel ausgehändigt war. Diese muss ich jetzt zu Bettargh Abgrundlied bringen.~
-@62033  = ~Barakuir
-
-Der Zugang nach Barakuir liegt im Osten, jenseits eines großen Sees, den die Zwerge "Eisensee" nennen. Ich bin gespannt, was der Rat dazu sagt.~
 @62040  = ~Die Reise nach Barakuir
 
 Ich soll nach Osten über einen See zu der alten Heimstatt des Clan Duergar, nach Barakuir, reisen und dort nach Hinweisen suchen, warum Mith Barak hoffte, dort seinen Fluch beseitigen zu können. Sorni Arnschädel wird mir Boote bereitstellen. Ich soll Bresk am Platz von Bhaerynden treffen.~
@@ -614,10 +538,7 @@ Im Auftrag des Rates soll ich mich mit Vronia in Ihrer Behausung abstimmen, um d
 
 Da ich das Rätsel um den Magier Ellhimar gelöst habe sollte ich erneut im Regentschaftsrat vorbeisehen, wie er mit dieser Nachricht umgeht.~
 
-//_______________________________Die Astrale See
-@62100  = ~Die Astrale See
 
-Bettargh hat das Buch, welches Beldas in Kerzenburg erworben hatte, gelesen. Es handelt von der Astralebene im Allgemeinen und im Besonderen von Reisen in diese Ebene. Er hat mir eine Niederschrift davon in Borthuns Tagebuch gelegt, damit ich dort jederzeit darauf zugreifen kann.~
 //_______________________________Das Buch für den Zwergenkönig
 @62101  = ~Das Buch für den Zwergenkönig
 
@@ -626,13 +547,7 @@ Ich soll das Buch, das König Mith Barak aus meiner alten Heimat Kerzenburg erha
 @62102  = ~Das Buch für den Zwergenkönig
 
 Ich habe das Buch aus meiner alten Heimat Kerzenburg zu dem zwergischen Gelehrten Bettargh Abgrundlied in die Halle der Runensteine gebracht. Er lässt davon Abschriften anfertigen und meldet sich wieder, wenn neue Erkenntnisse vorliegen.~
-//_______________________________Githyanki
-@62200  = ~Githyanki
 
-Ellhimar ist von den Githyanki ermordet worden! Nun kenne ich zumindest eine der Gruppen, die hinter der ganzen Sache zu stecken scheint.~
-@62201  = ~Githyanki
-
-Ellhimar ist von den Githyanki entführt worden! Nun kenne ich zumindest eine der Gruppen, die hinter der ganzen Sache zu stecken scheint.~
 // NEW Return to surface
 @63001  = ~Zurück an die Oberfläche
 
